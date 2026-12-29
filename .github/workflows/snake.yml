@@ -1,0 +1,27 @@
+name: contributions grid
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Vikram8553
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark
+            dist/snake-light.svg?color_snake=#f78166
+
+      - uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: grid
+          folder: dist
+          clean: false
+          single-commit: true

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f78166"/>
+      <stop offset="45%" stop-color="#d2a8ff"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="999" height="251" rx="12"/></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="251" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <g clip-path="url(#card)">
+    <rect x="-300" y="0" width="300" height="252" fill="url(#sweep)">
+      <animate attributeName="x" values="-300;1000" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.5" y="0.5" width="999" height="34" rx="12" fill="#161b22"/>
+  <rect x="0.5" y="24" width="999" height="12" fill="#161b22"/>
+  <line x1="0.5" y1="34.5" x2="999" y2="34.5" stroke="#30363d"/>
+  <circle cx="24" cy="18" r="5.5" fill="#f85149"/>
+  <circle cx="44" cy="18" r="5.5" fill="#d29922"/>
+  <circle cx="64" cy="18" r="5.5" fill="#3fb950"/>
+  <text x="500" y="23" fill="#7d8590" font-size="13" text-anchor="middle">~/build — zsh</text>
+
+  <text x="28" y="76" font-size="16" fill="#7d8590">
+    <tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> whoami</tspan>
+  </text>
+
+  <text x="28" y="112" font-size="30" font-weight="600" fill="#e6edf3">
+    <tspan fill="#ff7b72">vikram</tspan><tspan fill="#7d8590"> — </tspan><tspan>I build the systems a company runs its money on
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.35;1" dur="2.4s" fill="freeze"/>
+    </tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze"/>
+  </text>
+
+  <text x="28" y="150" font-size="15" fill="#7d8590">
+    <tspan>CRM &amp; ERP products · order-to-cash · multi-tenant permissions · white-label delivery</tspan>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.45;1" dur="3s" fill="freeze"/>
+  </text>
+
+  <rect x="28" y="170" width="520" height="3" rx="1.5" fill="url(#rule)" opacity="0.9">
+    <animate attributeName="width" values="0;520" dur="1.6s" fill="freeze"/>
+  </rect>
+
+  <g font-size="13">
+    <rect x="28" y="192" width="106" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="81" y="209" fill="#58a6ff" text-anchor="middle">Laravel</text>
+    <rect x="144" y="192" width="98" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="193" y="209" fill="#7ee787" text-anchor="middle">Inertia</text>
+    <rect x="252" y="192" width="86" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="295" y="209" fill="#d2a8ff" text-anchor="middle">React</text>
+    <rect x="348" y="192" width="82" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="389" y="209" fill="#ffa657" text-anchor="middle">MySQL</text>
+    <rect x="440" y="192" width="118" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="499" y="209" fill="#a5d6ff" text-anchor="middle">WooCommerce</text>
+    <rect x="568" y="192" width="86" height="26" rx="13" fill="#21262d" stroke="#30363d"/>
+    <text x="611" y="209" fill="#f85149" text-anchor="middle"> PHPUnit</text>
+  </g>
+
+  <g font-size="13" fill="#7d8590">
+    <text x="972" y="209" text-anchor="end">
+      <tspan fill="#3fb950">tsc --noEmit</tspan> ok
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6;1" dur="3.6s" fill="freeze"/>
+    </text>
+  </g>
+
+  <rect x="700" y="60" width="9" height="22" fill="#58a6ff">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

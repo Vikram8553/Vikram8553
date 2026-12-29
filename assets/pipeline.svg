@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="hub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f78166"/>
+      <stop offset="50%" stop-color="#d2a8ff"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <path id="wire" d="M110 78 H900" fill="none"/>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="205" rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <text x="28" y="34" font-size="13" fill="#7d8590" letter-spacing="1.5">THE SPINE I KEEP REBUILDING — ORDER TO CASH</text>
+
+  <g font-size="13" text-anchor="middle">
+    <g>
+      <rect x="28" y="60" width="124" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="90" y="84" fill="#7ee787">enquiry</text>
+    </g>
+    <g>
+      <rect x="196" y="60" width="124" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="258" y="84" fill="#7ee787">proforma</text>
+    </g>
+    <g>
+      <rect x="364" y="60" width="124" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="426" y="84" fill="#7ee787">dispatch</text>
+    </g>
+    <g>
+      <rect x="532" y="60" width="124" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="594" y="84" fill="#7ee787">invoice</text>
+    </g>
+    <g>
+      <rect x="700" y="60" width="124" height="38" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="762" y="84" fill="#7ee787">payment</text>
+    </g>
+    <g>
+      <rect x="868" y="60" width="104" height="38" rx="8" fill="none" stroke="#30363d" stroke-dasharray="4 3">
+        <animate attributeName="stroke" values="#30363d;#d2a8ff;#30363d" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="920" y="84" fill="#7d8590">ledger</text>
+    </g>
+  </g>
+
+  <g stroke="#30363d" stroke-width="1.5">
+    <line x1="152" y1="79" x2="196" y2="79"/>
+    <line x1="320" y1="79" x2="364" y2="79"/>
+    <line x1="488" y1="79" x2="532" y2="79"/>
+    <line x1="656" y1="79" x2="700" y2="79"/>
+    <line x1="824" y1="79" x2="868" y2="79"/>
+  </g>
+
+  <circle r="5" fill="#f78166">
+    <animateMotion dur="4.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+      <mpath href="#wire"/>
+    </animateMotion>
+    <animate attributeName="r" values="5;7;5" dur="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="13" fill="none" stroke="#f78166" stroke-opacity="0.45">
+    <animateMotion dur="4.6s" repeatCount="indefinite">
+      <mpath href="#wire"/>
+    </animateMotion>
+    <animate attributeName="r" values="6;16" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.5;0" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="28" y="140" font-size="12" fill="#7d8590">every record above is derived from the one before it — the operator confirms, never retypes</text>
+
+  <rect x="28" y="152" width="944" height="4" rx="2" fill="url(#hub)" opacity="0.85"/>
+  <text x="28" y="180" font-size="12" fill="#7d8590">one permission catalog gates all of it · flow builder configures it per customer · brand scrubbed per install</text>
+</svg>
