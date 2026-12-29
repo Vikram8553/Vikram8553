@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404">
+  <style>
+    .g { font-family: Georgia, "Times New Roman", serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .row { opacity: 0; animation: post .45s ease-out forwards; }
+    @keyframes post { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .row { opacity: 1; animation: none; }
+      .draw { stroke-dashoffset: 0 !important; animation: none !important; }
+    }
+    .draw { stroke-dasharray: 932; stroke-dashoffset: 932; animation: draw .9s ease-out .1s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="403" rx="10" fill="#141b23" stroke="#33414f"/>
+
+  <text class="g" x="34" y="52" font-size="30" fill="#dde5ee">Statement of work</text>
+  <text class="m" x="966" y="47" font-size="12" fill="#7f8fa1" text-anchor="end">every figure counted from the repository, 29 Dec 2026</text>
+  <text class="g" x="34" y="80" font-size="16" font-style="italic" fill="#8b9aab">Multi-tenant CRM and ERP for companies that keep their books in Tally.</text>
+
+  <line class="draw" x1="34" y1="98" x2="966" y2="98" stroke="#FD7F28" stroke-width="2"/>
+
+  <text class="g" x="34" y="126" font-size="14" font-style="italic" fill="#7f8fa1">Particulars</text>
+  <text class="g" x="966" y="126" font-size="14" font-style="italic" fill="#7f8fa1" text-anchor="end">Figures</text>
+  <line x1="34" y1="136" x2="966" y2="136" stroke="#26313c"/>
+
+  <g class="row" style="animation-delay:.35s">
+    <text class="g" x="34" y="166" font-size="17" fill="#c6d2de">Order-to-cash CRM and ERP, Laravel 12 + Inertia + React</text>
+    <text class="m" x="966" y="166" font-size="17" fill="#e8eef5" text-anchor="end">1,649 commits</text>
+    <line x1="34" y1="178" x2="966" y2="178" stroke="#1e2732"/>
+  </g>
+  <g class="row" style="animation-delay:.47s">
+    <text class="g" x="34" y="202" font-size="17" fill="#c6d2de">Packaged modules in that product</text>
+    <text class="m" x="966" y="202" font-size="17" fill="#e8eef5" text-anchor="end">55</text>
+    <line x1="34" y1="214" x2="966" y2="214" stroke="#1e2732"/>
+  </g>
+  <g class="row" style="animation-delay:.59s">
+    <text class="g" x="34" y="238" font-size="17" fill="#c6d2de">Migrations, forward-only, against a live book</text>
+    <text class="m" x="966" y="238" font-size="17" fill="#e8eef5" text-anchor="end">545</text>
+    <line x1="34" y1="250" x2="966" y2="250" stroke="#1e2732"/>
+  </g>
+  <g class="row" style="animation-delay:.71s">
+    <text class="g" x="34" y="274" font-size="17" fill="#c6d2de">React screens under resources/js/pages</text>
+    <text class="m" x="966" y="274" font-size="17" fill="#e8eef5" text-anchor="end">281</text>
+    <line x1="34" y1="286" x2="966" y2="286" stroke="#1e2732"/>
+  </g>
+  <g class="row" style="animation-delay:.83s">
+    <text class="g" x="34" y="310" font-size="17" fill="#c6d2de">Feature test files</text>
+    <text class="m" x="966" y="310" font-size="17" fill="#e8eef5" text-anchor="end">602</text>
+    <line x1="34" y1="322" x2="966" y2="322" stroke="#1e2732"/>
+  </g>
+  <g class="row" style="animation-delay:.95s">
+    <text class="g" x="34" y="346" font-size="17" fill="#c6d2de">JS contract files that pin the shipped UI strings</text>
+    <text class="m" x="966" y="346" font-size="17" fill="#e8eef5" text-anchor="end">211</text>
+    <line x1="34" y1="358" x2="966" y2="358" stroke="#26313c"/>
+  </g>
+
+  <line x1="34" y1="362" x2="966" y2="362" stroke="#FD7F28" stroke-width="2"/>
+  <line x1="34" y1="367" x2="966" y2="367" stroke="#FD7F28" stroke-width="1"/>
+
+  <text class="g" x="34" y="392" font-size="15" font-style="italic" fill="#8b9aab">Two more lines that do not fit a column: 15,927 lines of rulings, and 58 audit artefacts behind them.</text>
+</svg>

@@ -1,67 +1,78 @@
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/hero.svg" alt="vikram — builds the systems a company runs its money on" width="1000">
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/sheet.svg" alt="Statement of work: 1,649 commits, 55 packaged modules, 545 migrations, 281 React screens, 602 feature test files, 211 JS contract files" width="1000">
 
-<br>
+I build the systems a trading company runs its money on. Multi-tenant CRM and ERP,
+Laravel 12 with Inertia and React, configurable enough that one codebase ships under
+several brands without a fork.
 
-### The work is real. Most of it just isn't public.
+The ledger has to agree with the printed bill. That is not a detail: it is the paper a
+customer argues with, and the one an accountant refuses to sign otherwise.
 
-I build CRM and ERP products for companies that run on a ledger, not on a dashboard:
-multi-tenant, permission-driven, and configurable enough that one codebase ships under
-several brands without a fork. Order-to-cash — enquiry to payment — reconciled against the
-number the printed bill carries, because that is the number a customer argues with.
+Before I wrote that software I was on the other side of the counter. Relationship officer
+at a bank in Bengaluru, selling and reconciling. Then an internship building an e-commerce
+store. I write for people who keep their books in Tally because I have sat with the ledger
+problem rather than read about it.
 
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/numbers.svg" alt="1,649 commits, 8,336 tracked files, 55 packaged modules, 545 migrations, 611 feature test classes, 281 React screens" width="1000">
+### Where the work is
 
-<br>
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/sites.svg" alt="Ten sites and storefronts built and delivered" width="1000">
 
-### The spine I keep rebuilding
+Storefronts, a WordPress build, a PHP MVC store, a local-first inventory app for a warehouse
+running several PCs on LAN, and the marketing pages that feed the CRM. They live on company
+and client domains, so none of them are linked here. Ask, and I will walk you through any of
+them on a screen.
 
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/pipeline.svg" alt="enquiry, proforma, dispatch, invoice, payment, ledger — one permission catalog gates all of it" width="1000">
+### The spine
 
-<br>
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/spine.svg" alt="enquiry, proforma, dispatch, invoice, payment, ledger" width="1000">
 
-Every record above is derived from the one before it. The operator confirms a number, never
-retypes one. Screen count, module count and migration count are measured from the repository,
-not recalled from memory — and the tooling that produces them is in the same tree.
+### How it gets checked
 
-### What I refuse to fake
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/checks.svg" alt="the closure register columns and the three commands that gate a build" width="1000">
 
-That graph below is the honest kind. No empty "day 1 of 365" commit spam, no bot pull
-requests, no third-party badge service inventing stars. A large share of my output lives in
-private repositories under client agreements, so the public graph undercounts the work by
-design. If you need the real number, ask and I will walk you through it on a screen.
+From the handover note in the repo, unchanged:
 
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/graph.svg" alt="contribution calendar, 1,332 contributions over the last twelve months" width="1000">
+> Never claim "done" without freshly checked evidence, and for visual work, look at a
+> rendered screenshot before saying it looks right. Browser tests in real Chrome. Push only
+> after asking.
 
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/grid/snake-dark.svg#gh-dark-mode-only" alt="a snake eating the contribution grid" width="1000">
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/grid/snake-light.svg#gh-light-mode-only" alt="a snake eating the contribution grid" width="1000">
+### Agents
 
-<br>
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/agents.svg" alt="how agent sessions are bound, accounted for, verified and handed over" width="1000">
 
-### How I actually work
+Most of the last two years was written with agents in the loop. What I actually built for
+that is the discipline around them: rules an agent has to read before it touches the tree, a
+register it must fill in, a build gate it cannot talk past, and a walker that opens a real
+browser so a UI claim can be checked instead of believed. An agent that cannot be audited is
+an agent that ships surprises.
 
-- **One blueprint file is the source of truth.** Rulings get written back into it. Decisions that live only in chat are decisions nobody implements twice.
-- **Green tests are not proof.** A change is finished when it has been seen working in a browser, not when a suite went quiet.
-- **The build is the gate.** `npm run build` bundles and then runs a JS contract suite that pins the exact strings shipped to customers, plus `tsc --noEmit` in strict mode. UI copy cannot drift past it unnoticed.
-- **Money is tested against paper.** Ledger entries are asserted against what the invoice prints, so rounding, freight and tax cannot disagree with the document a customer holds.
-- **Nothing of a customer leaves the machine.** No live documents, no credentials, no database dumps in a repository I hand over.
+### The graph, and what it misses
+
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/graph.svg" alt="contribution calendar, 1,334 contributions in the last twelve months" width="1000">
+
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/grid/snake-dark.svg#gh-dark-mode-only" alt="a snake crossing the contribution grid" width="1000">
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/grid/snake-light.svg#gh-light-mode-only" alt="a snake crossing the contribution grid" width="1000">
+
+That is a real calendar. No empty "day 1 of 365" commits, no bot pull requests, no third-party
+badge service inventing stars. It still undercounts the year, because the 1,649 commits of CRM
+work sit in a private repository, and a fair share of the rest belongs to clients whose code is
+not mine to publish.
 
 ### Public work
 
 | repo | what it is |
 |---|---|
-| [Fashionstore](https://github.com/Vikram8553/Fashionstore) | storefront build, 106 commits of hand-written HTML, CSS and JavaScript |
+| [ui-audit](https://github.com/Vikram8553/ui-audit) | 1,052 lines, 30 finding codes. Walks every screen a signed-in seat can reach and judges contrast from screenshot pixels rather than the CSS cascade |
+| [Fashionstore](https://github.com/Vikram8553/Fashionstore) | 106 commits of hand-written HTML, CSS and JavaScript |
 | [fintrack-pro](https://github.com/Vikram8553/fintrack-pro) | personal finance tracker |
 
-### This page
+### Elsewhere
 
-The diagrams are hand-written SVG in `assets/`, animated with SMIL — no image API that can go
-away, no build step. `tools/graph.js` regenerates the contribution grid from the GitHub GraphQL
-calendar; the snake is rebuilt nightly by `.github/workflows/snake.yml`.
+[LinkedIn](https://www.linkedin.com/in/vikram-k-990021191/), or vikramkar0@gmail.com. Bengaluru,
+India. B.E. Computer Science, Rajarajeswari College of Engineering.
 
-```text
-$ git log --since="12 months ago" --author=vikramkar0 --oneline | wc -l
-1020
-```
+### How this page is made
 
-One email address, one product line, one year. The rest of it is in repositories that are not
-mine to publish.
+The panels are hand-written SVG in `assets/`, animated with CSS and SMIL, no image service that
+can go away. `tools/graph.js` regenerates the contribution grid from the GitHub calendar.
+`.github/workflows/snake.yml` rebuilds the snake nightly. The counts were taken from the
+repositories on 29 December 2026 and each one is a command output, not a recollection.

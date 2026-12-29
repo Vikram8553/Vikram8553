@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="238" viewBox="0 0 1000 238">
+  <rect x="0.5" y="0.5" width="999" height="237" rx="10" fill="#141b23" stroke="#33414f"/>
+  <rect x="0.5" y="0.5" width="6" height="237" fill="#103C39"/>
+
+  <text x="40" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#dde5ee">Agents write most of the code. They do not decide what counts as done.</text>
+  <text x="40" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#8b9aab">The harness is the work: rules that bind the run, a register it has to fill, a gate it cannot talk past.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <text x="40" y="112" fill="#FD7F28">bind</text>
+    <text x="150" y="112" fill="#c6d2de">a rules file the agent reads before it touches the tree, and a blueprint of 175 recorded rulings</text>
+
+    <text x="40" y="142" fill="#FD7F28">account</text>
+    <text x="150" y="142" fill="#c6d2de">every requirement row names where it landed and what was tested, or it stays open</text>
+
+    <text x="40" y="172" fill="#FD7F28">verify</text>
+    <text x="150" y="172" fill="#c6d2de">the build runs the contract suite and strict typecheck; the walker opens a real browser and looks</text>
+
+    <text x="40" y="202" fill="#FD7F28">hand over</text>
+    <text x="150" y="202" fill="#c6d2de">when a session dies mid-task, the next one gets a note: what is done, what is next, what still binds</text>
+  </g>
+
+  <text x="966" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6f7f91" text-anchor="end">26 agent workspaces on this machine</text>
+</svg>

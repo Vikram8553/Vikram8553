@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286">
+  <rect x="0.5" y="0.5" width="999" height="285" rx="10" fill="#141b23" stroke="#33414f"/>
+
+  <text x="34" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#dde5ee">Nothing gets called done without a column for it</text>
+  <text x="34" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#8b9aab">The requirements register in the repo has ten columns. Five of them ask whether a human saw it work.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7f8fa1">
+    <text x="34" y="104">requirement</text>
+    <text x="286" y="104">landed in</text>
+    <text x="514" y="104">sender</text>
+    <text x="592" y="104">receiver</text>
+    <text x="684" y="104">browser</text>
+    <text x="770" y="104">permission</text>
+    <text x="884" y="104">mobile</text>
+  </g>
+  <line x1="34" y1="114" x2="966" y2="114" stroke="#26313c"/>
+  <text x="34" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#6f7f91">32 rows, and 58 audit artefacts behind them. Nothing is marked complete on a guess.</text>
+  <line x1="34" y1="156" x2="966" y2="156" stroke="#26313c"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+    <text x="34" y="188" fill="#FD7F28">$</text>
+    <text x="50" y="188" fill="#c6d2de">tsc &amp;&amp; vite build &amp;&amp; node scripts/run-js-tests.mjs</text>
+    <text x="966" y="188" fill="#7f8fa1" text-anchor="end">the gate: 211 files pin shipped UI strings</text>
+
+    <text x="34" y="216" fill="#FD7F28">$</text>
+    <text x="50" y="216" fill="#c6d2de">php artisan test</text>
+    <text x="966" y="216" fill="#7f8fa1" text-anchor="end">602 feature test files</text>
+
+    <text x="34" y="244" fill="#FD7F28">$</text>
+    <text x="50" y="244" fill="#c6d2de">node bin/ui-audit.mjs --seeds=/dashboard</text>
+    <text x="966" y="244" fill="#7f8fa1" text-anchor="end">screens walked in Chrome, public tool</text>
+  </g>
+
+  <text x="34" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#8b9aab">Green tests are not the proof. A rendered screenshot is.</text>
+</svg>

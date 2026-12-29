@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248">
+  <rect x="0.5" y="0.5" width="999" height="247" rx="10" fill="#141b23" stroke="#33414f"/>
+  <rect x="0.5" y="0.5" width="6" height="247" fill="#103C39"/>
+
+  <text x="40" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#FD7F28">10</text>
+  <text x="40" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#8b9aab">sites and storefronts</text>
+  <text x="40" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#8b9aab">built and delivered</text>
+  <text x="40" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f7f91">not linked: they run on</text>
+  <text x="40" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f7f91">company and client domains</text>
+
+  <line x1="228" y1="40" x2="228" y2="208" stroke="#26313c"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c6d2de">
+    <text x="256" y="62">WooCommerce storefront over a bought parent theme, with its own</text>
+    <text x="256" y="82" font-size="16">catalogue generator and an offline render harness</text>
+    <text x="256" y="112">Hand-coded HTML, CSS and JavaScript store, 106 commits</text>
+    <text x="256" y="142">PHP MVC store, and a WordPress build for a power-supply maker</text>
+    <text x="256" y="172">Local-first inventory web app for a warehouse on LAN, mirrored to Tally</text>
+    <text x="256" y="202">Marketing site and sales preview prototype for a no-code CRM</text>
+  </g>
+</svg>

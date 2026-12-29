@@ -4,7 +4,7 @@ const cal = JSON.parse(fs.readFileSync("graph.json", "utf8")).data.viewer
 const weeks = cal.weeks;
 const max = Math.max(...weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount)));
 const lv = (n) => (n === 0 ? 0 : n <= max * 0.15 ? 1 : n <= max * 0.4 ? 2 : n <= max * 0.7 ? 3 : 4);
-const COL = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"];
+const COL = ["#1b2530", "#0e4429", "#006d32", "#26a641", "#39d353"];
 const S = 13, G = 3, OX = 44, OY = 44, W = 1000, H = 178;
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -38,7 +38,7 @@ let legend = COL.map(
 ).join("");
 
 const svg = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Georgia, 'Times New Roman', serif">
   <defs>
     <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
@@ -47,9 +47,9 @@ const svg = `<?xml version="1.0" encoding="UTF-8"?>
     </linearGradient>
     <clipPath id="clip"><rect x="${OX - 4}" y="${OY - 4}" width="${weeks.length * (S + G)}" height="${7 * (S + G)}"/></clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="${OX}" y="18" font-size="12" fill="#e6edf3" font-weight="600">${cal.totalContributions} contributions in the last 12 months</text>
-  <text x="${W - 28}" y="18" font-size="11" fill="#7d8590" text-anchor="end">rendered from the GitHub contribution calendar, 29 Dec 2026</text>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="#141b23" stroke="#33414f"/>
+  <text x="${OX}" y="18" font-size="19" fill="#dde5ee">${cal.totalContributions} contributions in the last 12 months</text>
+  <text x="${W - 28}" y="18" font-size="11" fill="#7d8590" text-anchor="end">counted from the GitHub contribution calendar, 29 Dec 2026</text>
   ${months}
   ${wd}
   ${cells}
