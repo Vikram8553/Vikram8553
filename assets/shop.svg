@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396">
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .g { font-family: Georgia, "Times New Roman", serif; }
+    .card { opacity: 0; animation: rise .5s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .card { opacity: 1; animation: none; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="395" rx="10" fill="#141b23" stroke="#33414f"/>
+  <path d="M0.5 10.5 a10 10 0 0 1 10 -10 h979 a10 10 0 0 1 10 10 v34 h-1000 z" fill="#1b2530"/>
+  <line x1="0.5" y1="45" x2="1000" y2="45" stroke="#26313c"/>
+  <circle cx="24" cy="23" r="5" fill="#33414f"/>
+  <circle cx="40" cy="23" r="5" fill="#33414f"/>
+  <circle cx="56" cy="23" r="5" fill="#33414f"/>
+  <text class="m" x="80" y="27" font-size="12" fill="#7f8fa1">storefront — drawn mock, generic parts, no live site and no catalogue data</text>
+
+  <rect x="24" y="54" width="26" height="26" rx="4" fill="#FD7F28"/>
+  <rect x="58" y="58" width="96" height="9" rx="3" fill="#2f3d4c"/>
+  <rect x="58" y="72" width="58" height="7" rx="3" fill="#26313c"/>
+  <g class="m" font-size="12" fill="#93a4b5">
+    <text x="300" y="72">Shop</text><text x="366" y="72">Bulk</text><text x="432" y="72">Support</text><text x="518" y="72">Track</text>
+  </g>
+  <rect x="640" y="55" width="200" height="26" rx="13" fill="#1b2530" stroke="#26313c"/>
+  <text class="m" x="656" y="72" font-size="11" fill="#5f6f80">search part number</text>
+  <circle cx="940" cy="68" r="13" fill="none" stroke="#33414f"/>
+  <text class="m" x="940" y="72" font-size="11" fill="#93a4b5" text-anchor="middle">2</text>
+
+  <rect x="24" y="94" width="952" height="82" rx="8" fill="#103C39"/>
+  <text class="g" x="52" y="130" font-size="23" fill="#e9f3f0">Panel-mount switch-mode supplies</text>
+  <text class="m" x="52" y="154" font-size="12" fill="#8fb8b1">one courier, 24 and 48 hour delivery, pay by card or UPI, stock shown as in or out</text>
+  <rect x="770" y="118" width="176" height="34" rx="6" fill="#FD7F28"/>
+  <text class="m" x="858" y="140" font-size="13" fill="#14181c" text-anchor="middle">Enquire on bulk</text>
+
+  <g class="card" style="animation-delay:.12s">
+    <rect x="24" y="188" width="226" height="168" rx="8" fill="#101820" stroke="#26313c"/>
+    <rect x="36" y="198" width="202" height="64" rx="4" fill="#1b2530"/>
+    <rect x="60" y="216" width="154" height="6" rx="3" fill="#2f3d4c"/>
+    <rect x="60" y="228" width="120" height="6" rx="3" fill="#26313c"/>
+    <circle cx="137" cy="248" r="6" fill="none" stroke="#33414f"/>
+    <rect x="36" y="274" width="150" height="8" rx="3" fill="#2a3644"/>
+    <rect x="36" y="288" width="96" height="8" rx="3" fill="#223142"/>
+    <rect x="36" y="302" width="76" height="18" rx="4" fill="#0e4429"/>
+    <text class="m" x="74" y="315" font-size="10" fill="#39d353" text-anchor="middle">IN STOCK</text>
+    <text class="m" x="36" y="344" font-size="13" fill="#dde5ee">₹ 1,240</text>
+    <rect x="146" y="328" width="92" height="22" rx="5" fill="none" stroke="#FD7F28"/>
+    <text class="m" x="192" y="343" font-size="11" fill="#FD7F28" text-anchor="middle">Enquire</text>
+  </g>
+  <g class="card" style="animation-delay:.22s">
+    <rect x="266" y="188" width="226" height="168" rx="8" fill="#101820" stroke="#26313c"/>
+    <rect x="278" y="198" width="202" height="64" rx="4" fill="#1b2530"/>
+    <rect x="302" y="216" width="154" height="6" rx="3" fill="#2f3d4c"/>
+    <rect x="302" y="228" width="104" height="6" rx="3" fill="#26313c"/>
+    <circle cx="379" cy="248" r="6" fill="none" stroke="#33414f"/>
+    <rect x="278" y="274" width="132" height="8" rx="3" fill="#2a3644"/>
+    <rect x="278" y="288" width="84" height="8" rx="3" fill="#223142"/>
+    <rect x="278" y="302" width="76" height="18" rx="4" fill="#0e4429"/>
+    <text class="m" x="316" y="315" font-size="10" fill="#39d353" text-anchor="middle">IN STOCK</text>
+    <text class="m" x="278" y="344" font-size="13" fill="#dde5ee">₹ 890</text>
+    <rect x="388" y="328" width="92" height="22" rx="5" fill="none" stroke="#FD7F28"/>
+    <text class="m" x="434" y="343" font-size="11" fill="#FD7F28" text-anchor="middle">Compare</text>
+  </g>
+  <g class="card" style="animation-delay:.32s">
+    <rect x="508" y="188" width="226" height="168" rx="8" fill="#101820" stroke="#26313c"/>
+    <rect x="520" y="198" width="202" height="64" rx="4" fill="#1b2530"/>
+    <rect x="544" y="216" width="154" height="6" rx="3" fill="#2f3d4c"/>
+    <rect x="544" y="228" width="132" height="6" rx="3" fill="#26313c"/>
+    <circle cx="621" cy="248" r="6" fill="none" stroke="#33414f"/>
+    <rect x="520" y="274" width="144" height="8" rx="3" fill="#2a3644"/>
+    <rect x="520" y="288" width="72" height="8" rx="3" fill="#223142"/>
+    <rect x="520" y="302" width="94" height="18" rx="4" fill="#3a1d1d"/>
+    <text class="m" x="567" y="315" font-size="10" fill="#c9584a" text-anchor="middle">OUT OF STOCK</text>
+    <text class="m" x="520" y="344" font-size="13" fill="#6f7f91">₹ 2,050</text>
+    <rect x="630" y="328" width="92" height="22" rx="5" fill="none" stroke="#33414f"/>
+    <text class="m" x="676" y="343" font-size="11" fill="#6f7f91" text-anchor="middle">Notify me</text>
+  </g>
+  <g class="card" style="animation-delay:.42s">
+    <rect x="750" y="188" width="226" height="168" rx="8" fill="#101820" stroke="#26313c"/>
+    <rect x="762" y="198" width="202" height="64" rx="4" fill="#1b2530"/>
+    <rect x="786" y="216" width="154" height="6" rx="3" fill="#2f3d4c"/>
+    <rect x="786" y="228" width="112" height="6" rx="3" fill="#26313c"/>
+    <circle cx="863" cy="248" r="6" fill="none" stroke="#33414f"/>
+    <rect x="762" y="274" width="126" height="8" rx="3" fill="#2a3644"/>
+    <rect x="762" y="288" width="90" height="8" rx="3" fill="#223142"/>
+    <rect x="762" y="302" width="76" height="18" rx="4" fill="#0e4429"/>
+    <text class="m" x="800" y="315" font-size="10" fill="#39d353" text-anchor="middle">IN STOCK</text>
+    <text class="m" x="762" y="344" font-size="13" fill="#dde5ee">₹ 3,480</text>
+    <rect x="872" y="328" width="92" height="22" rx="5" fill="none" stroke="#FD7F28"/>
+    <text class="m" x="918" y="343" font-size="11" fill="#FD7F28" text-anchor="middle">Enquire</text>
+  </g>
+
+  <text class="m" x="24" y="380" font-size="11" fill="#6f7f91">child theme over a bought parent, catalogue CSV generator, offline render harness, geometry probes in headless Edge</text>
+</svg>

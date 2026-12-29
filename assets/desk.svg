@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <style>
+    .g { font-family: Georgia, "Times New Roman", serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .bar { transform: scaleY(0); transform-origin: bottom; animation: grow .55s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleY(1); } }
+    .fade { opacity: 0; animation: in .5s ease-out forwards; }
+    @keyframes in { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar { transform: none; animation: none; }
+      .fade { opacity: 1; animation: none; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#141b23" stroke="#33414f"/>
+  <path d="M0.5 10.5 a10 10 0 0 1 10 -10 h979 a10 10 0 0 1 10 10 v34 h-1000 z" fill="#1b2530"/>
+  <line x1="0.5" y1="45" x2="1000" y2="45" stroke="#26313c"/>
+  <circle cx="24" cy="23" r="5" fill="#33414f"/>
+  <circle cx="40" cy="23" r="5" fill="#33414f"/>
+  <circle cx="56" cy="23" r="5" fill="#33414f"/>
+  <text class="m" x="80" y="27" font-size="12" fill="#7f8fa1">order desk — drawn from the real layout, no customer screen and no customer data</text>
+
+  <rect x="0.5" y="46" width="190" height="393" fill="#101820"/>
+  <line x1="190.5" y1="46" x2="190.5" y2="439" stroke="#26313c"/>
+  <text class="g" x="24" y="72" font-size="15" fill="#6f7f91">desks</text>
+
+  <g class="m" font-size="13">
+    <rect x="0.5" y="86" width="3" height="18" fill="#FD7F28"/>
+    <text x="24" y="100" fill="#FD7F28">Orders</text>
+    <text x="24" y="134" fill="#93a4b5">Proforma</text>
+    <text x="24" y="168" fill="#93a4b5">Dispatch</text>
+    <text x="24" y="202" fill="#93a4b5">Invoices</text>
+    <text x="24" y="236" fill="#93a4b5">Ledger</text>
+    <text x="24" y="270" fill="#93a4b5">Customers</text>
+    <text x="24" y="304" fill="#93a4b5">Leads</text>
+    <text x="24" y="338" fill="#93a4b5">Price book</text>
+    <text x="24" y="372" fill="#93a4b5">Payments</text>
+  </g>
+
+  <text class="g" x="222" y="88" font-size="23" fill="#dde5ee">Where orders stand</text>
+  <text class="m" x="222" y="110" font-size="12" fill="#7f8fa1">one station list feeds the bars and the rows behind every click</text>
+
+  <g class="m" font-size="11" fill="#7f8fa1" text-anchor="middle">
+    <g class="bar" style="animation-delay:.15s"><rect x="232" y="185" width="46" height="5" rx="2" fill="#223142"/><text x="255" y="180" fill="#93a4b5">2</text></g>
+    <g class="bar" style="animation-delay:.22s"><rect x="322" y="185" width="46" height="5" rx="2" fill="#223142"/><text x="345" y="180" fill="#93a4b5">2</text></g>
+    <g class="bar" style="animation-delay:.29s"><rect x="412" y="143" width="46" height="47" rx="2" fill="#FD7F28"/><text x="435" y="138" fill="#FD7F28">18</text></g>
+    <g class="bar" style="animation-delay:.36s"><rect x="502" y="174" width="46" height="16" rx="2" fill="#223142"/><text x="525" y="169" fill="#93a4b5">4</text></g>
+    <g class="bar" style="animation-delay:.43s"><rect x="592" y="170" width="46" height="20" rx="2" fill="#223142"/><text x="615" y="165" fill="#93a4b5">5</text></g>
+    <g class="bar" style="animation-delay:.5s"><rect x="682" y="162" width="46" height="28" rx="2" fill="#223142"/><text x="705" y="157" fill="#93a4b5">7</text></g>
+    <g class="bar" style="animation-delay:.57s"><rect x="772" y="182" width="46" height="8" rx="2" fill="#223142"/><text x="795" y="177" fill="#93a4b5">3</text></g>
+    <g class="bar" style="animation-delay:.64s"><rect x="862" y="76" width="46" height="114" rx="2" fill="#2b5d57"/><text x="885" y="71" fill="#7fb8ae">44</text></g>
+  </g>
+  <line x1="222" y1="191" x2="966" y2="191" stroke="#26313c"/>
+  <g class="m" font-size="10" fill="#6f7f91" text-anchor="middle">
+    <text x="255" y="207">SO in</text><text x="345" y="207">Sales</text><text x="435" y="207">PI ready</text><text x="525" y="207">Accounts</text>
+    <text x="615" y="207">Fulfil</text><text x="705" y="207">Dispatch</text><text x="795" y="207">Delivery</text><text x="885" y="207">Closed</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.8s">
+    <text class="g" x="222" y="240" font-size="16" fill="#c6d2de">The register behind the orange bar</text>
+    <g class="m" font-size="11" fill="#6f7f91">
+      <text x="236" y="262">order</text><text x="430" y="262">party</text><text x="690" y="262">stage</text><text x="966" y="262" text-anchor="end">amount</text>
+    </g>
+    <line x1="222" y1="270" x2="966" y2="270" stroke="#26313c"/>
+    <g class="m" font-size="13">
+      <text x="236" y="294" fill="#93a4b5">PI-2041</text><text x="430" y="294" fill="#c6d2de">Alpha Traders</text><text x="690" y="294" fill="#FD7F28">PI ready</text><text x="966" y="294" fill="#e8eef5" text-anchor="end">₹ 1,26,400</text>
+      <line x1="222" y1="306" x2="966" y2="306" stroke="#1e2732"/>
+      <text x="236" y="330" fill="#93a4b5">PI-2038</text><text x="430" y="330" fill="#c6d2de">Beta Electricals</text><text x="690" y="330" fill="#FD7F28">PI ready</text><text x="966" y="330" fill="#e8eef5" text-anchor="end">₹ 41,250</text>
+      <line x1="222" y1="342" x2="966" y2="342" stroke="#1e2732"/>
+      <text x="236" y="366" fill="#93a4b5">PI-2033</text><text x="430" y="366" fill="#c6d2de">Gamma Hardware</text><text x="690" y="366" fill="#FD7F28">PI ready</text><text x="966" y="366" fill="#e8eef5" text-anchor="end">₹ 22,750</text>
+      <line x1="222" y1="378" x2="966" y2="378" stroke="#1e2732"/>
+      <text x="236" y="402" fill="#93a4b5">PI-2029</text><text x="430" y="402" fill="#c6d2de">Delta Controls</text><text x="690" y="402" fill="#FD7F28">PI ready</text><text x="966" y="402" fill="#e8eef5" text-anchor="end">₹ 8,900</text>
+    </g>
+    <text class="m" x="222" y="428" font-size="11" fill="#6f7f91">placeholder parties and figures — the point is the shape: bar number equals the rows behind its link</text>
+  </g>
+</svg>
