@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286">
+  <style>
+    .g { font-family: Georgia, "Times New Roman", serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .r { opacity: 0; animation: in .45s ease-out forwards; }
+    @keyframes in { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .r { opacity: 1; animation: none; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="285" rx="10" fill="#141b23" stroke="#33414f"/>
+
+  <text class="g" x="34" y="46" font-size="22" fill="#dde5ee">AI writes most of this code. Every failure below is one I hit</text>
+  <text class="g" x="34" y="70" font-size="15" font-style="italic" fill="#8b9aab">Not a model I trained. A harness that makes somebody else's model safe to merge.</text>
+
+  <g class="m" font-size="11" fill="#6f7f91">
+    <text x="34" y="100">what breaks</text>
+    <text x="272" y="100">what stops it here</text>
+  </g>
+  <line x1="34" y1="110" x2="966" y2="110" stroke="#26313c"/>
+
+  <g class="m" font-size="13">
+    <g class="r" style="animation-delay:.15s">
+      <text x="34" y="140" fill="#FD7F28">hallucination</text>
+      <text x="272" y="140" fill="#c6d2de">it says the screen looks right; a real browser opens it and reads contrast off pixels</text>
+      <line x1="34" y1="152" x2="966" y2="152" stroke="#1e2732"/>
+    </g>
+    <g class="r" style="animation-delay:.3s">
+      <text x="34" y="176" fill="#FD7F28">silent failure</text>
+      <text x="272" y="176" fill="#c6d2de">tests go green on a wrong UI: 211 contract files pin the exact shipped strings</text>
+      <line x1="34" y1="188" x2="966" y2="188" stroke="#1e2732"/>
+    </g>
+    <g class="r" style="animation-delay:.45s">
+      <text x="34" y="212" fill="#FD7F28">context rot</text>
+      <text x="272" y="212" fill="#c6d2de">a session dies mid-task; the next inherits what is done, what is next, what binds</text>
+      <line x1="34" y1="224" x2="966" y2="224" stroke="#1e2732"/>
+    </g>
+    <g class="r" style="animation-delay:.6s">
+      <text x="34" y="248" fill="#FD7F28">invented rules</text>
+      <text x="272" y="248" fill="#c6d2de">175 rulings sit in a blueprint it reads before it is allowed to touch the tree</text>
+    </g>
+  </g>
+
+  <text class="m" x="966" y="274" font-size="11" fill="#6f7f91" text-anchor="end">26 agent workspaces on this machine, 58 audit artefacts behind the register</text>
+</svg>

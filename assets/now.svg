@@ -16,16 +16,16 @@
 
   <g class="m" font-size="13">
     <g class="r" style="animation-delay:.2s">
-      <text x="40" y="94" fill="#FD7F28">agents</text>
-      <text x="150" y="94" fill="#c6d2de">AI writes most of the code. The job is now proving it: a real browser opens the screen first.</text>
+      <text x="40" y="94" fill="#FD7F28">published</text>
+      <text x="150" y="94" fill="#c6d2de">ui-audit as a public tool: 1,052 lines, 30 finding codes, one command, no API key.</text>
     </g>
     <g class="r" style="animation-delay:.4s">
-      <text x="40" y="126" fill="#FD7F28">published</text>
-      <text x="150" y="126" fill="#c6d2de">ui-audit as a public tool: 1,052 lines, 30 finding codes, one command, no API key.</text>
+      <text x="40" y="126" fill="#FD7F28">cutting</text>
+      <text x="150" y="126" fill="#c6d2de">281 screens is too many doors. This month deletes them, not adds more.</text>
     </g>
     <g class="r" style="animation-delay:.6s">
-      <text x="40" y="158" fill="#FD7F28">cutting</text>
-      <text x="150" y="158" fill="#c6d2de">281 screens is too many doors. This month deletes them, not adds more.</text>
+      <text x="40" y="158" fill="#FD7F28">next</text>
+      <text x="150" y="158" fill="#c6d2de">moving generated PDFs off the server, onto a drive reached by signed links.</text>
     </g>
   </g>
 

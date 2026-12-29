@@ -4,7 +4,12 @@ Multi-tenant CRM and ERP for trading companies that keep their books in Tally. L
 Inertia and React, one codebase that ships under several brands without a fork. The desk above is
 drawn from the real layout, with placeholder parties.
 
-<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/now.svg" alt="What is on the desk in December 2026: agents, a published audit tool, and screens being cut" width="1000">
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/now.svg" alt="What is on the desk in December 2026: a published audit tool, screens being cut, PDFs moving to signed links" width="1000">
+
+<img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/ai.svg" alt="Register of AI failure modes and their guards: hallucination, silent failure, context rot, invented rules" width="1000">
+
+The interesting AI problem is not getting a model to write the code. It is deciding what counts as
+proof afterwards, because a confident wrong answer ships just as fast as a right one.
 
 <img src="https://raw.githubusercontent.com/Vikram8553/Vikram8553/main/assets/shop.svg" alt="Drawn mock of a parts storefront: nav, search, teal hero band, four product cards with in stock or out of stock badges, prices in rupees and enquiry buttons" width="1000">
 
