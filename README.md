@@ -7,10 +7,10 @@ several brands without a fork.
 The ledger has to agree with the printed bill. That is not a detail: it is the paper a
 customer argues with, and the one an accountant refuses to sign otherwise.
 
-Before I wrote that software I was on the other side of the counter. Relationship officer
-at a bank in Bengaluru, selling and reconciling. Then an internship building an e-commerce
-store. I write for people who keep their books in Tally because I have sat with the ledger
-problem rather than read about it.
+Three years of that came from the other side of the counter. Relationship manager in
+banking, then banker and software developer at IDFC, where I wrote the tools my own desk
+needed. Now I build for a startup. I write software for people who keep their books in Tally
+because I have sat with the ledger problem rather than read about it.
 
 ### Where the work is
 
